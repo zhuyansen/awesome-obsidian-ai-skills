@@ -2,7 +2,7 @@
 
 [English](README.md)
 
-让 Claude Code、Codex 等 agent **读写和整理 Obsidian 库**的开源 skill、MCP 服务和 AI 插件,以及由 agent 维护的第二大脑工作流。共 159 个仓库,每个都由 [Agent Skills Hub (agentskillshub.top)](https://agentskillshub.top) 读过 README 并做了安全评级。
+让 Claude Code、Codex 等 agent **读写和整理 Obsidian 库**的开源 skill、MCP 服务和 AI 插件,以及由 agent 维护的第二大脑工作流。共 160 个仓库,每个都由 [Agent Skills Hub (agentskillshub.top)](https://agentskillshub.top) 读过 README 并做了安全评级。
 
 带类型筛选的在线页面:**[https://agentskillshub.top/best/obsidian-second-brain/](https://agentskillshub.top/best/obsidian-second-brain/)** · 每 8 小时刷新
 
@@ -27,7 +27,7 @@
 <table>
 <tr>
 <td align="center" valign="top" width="33%"><b>🧩 Agent Skill</b><br><sub>39 个仓库</sub><br><br><a href="https://github.com/917Dhj/DeepPaperNote"><img src="assets/previews/917Dhj__DeepPaperNote.jpg" width="260" alt="917Dhj/DeepPaperNote"></a><br><sub>教 agent 在你的 Obsidian 库里干活的 skill。</sub><br><a href="#type-skill"><b>查看列表 →</b></a></td>
-<td align="center" valign="top" width="33%"><b>🔌 MCP 服务</b><br><sub>36 个仓库</sub><br><br><sub>让 AI 助手访问 Obsidian 库的 MCP 服务和桥接。</sub><br><a href="#type-mcp"><b>查看列表 →</b></a></td>
+<td align="center" valign="top" width="33%"><b>🔌 MCP 服务</b><br><sub>37 个仓库</sub><br><br><sub>让 AI 助手访问 Obsidian 库的 MCP 服务和桥接。</sub><br><a href="#type-mcp"><b>查看列表 →</b></a></td>
 <td align="center" valign="top" width="33%"><b>🧱 AI 插件</b><br><sub>39 个仓库</sub><br><br><a href="https://github.com/SystemSculpt/obsidian-systemsculpt-ai"><img src="assets/previews/SystemSculpt__obsidian-systemsculpt-ai.jpg" width="260" alt="SystemSculpt/obsidian-systemsculpt-ai"></a><br><sub>把大模型或 agent 装进 Obsidian 的插件。</sub><br><a href="#type-plugin"><b>查看列表 →</b></a></td>
 </tr>
 <tr>
@@ -40,7 +40,7 @@
 
 - [🧪 端到端实测](#tested)
 - [🧩 Agent Skill](#type-skill) (39)
-- [🔌 MCP 服务](#type-mcp) (36)
+- [🔌 MCP 服务](#type-mcp) (37)
 - [🧱 AI 插件](#type-plugin) (39)
 - [🧠 第二大脑工作流](#type-second_brain) (20)
 - [🔄 导入、发布与同步](#type-sync) (25)
@@ -80,8 +80,8 @@
 
 | 仓库 | 星数 | 做什么 | 安全评级 |
 |---|---:|---|---|
-| [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | 57.4k | Obsidian 的 agent skill，教 agent 使用 Obsidian CLI 及 Markdown、Bases、JSON Canvas 等开放… | [SAFE](https://agentskillshub.top/skill/obsidianmd/obsidian-skills/) |
-| [AgriciDaniel/claude-obsidian](https://github.com/AgriciDaniel/claude-obsidian) | 17.0k | Obsidian + Claude Code 的 AI 第二大脑：将资料整理成纯 Markdown 知识图谱，支持 AI 笔记与 PKM，基于 Karpath… | [SAFE](https://agentskillshub.top/skill/AgriciDaniel/claude-obsidian/) |
+| [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | 57.6k | Obsidian 的 agent skill，教 agent 使用 Obsidian CLI 及 Markdown、Bases、JSON Canvas 等开放… | [SAFE](https://agentskillshub.top/skill/obsidianmd/obsidian-skills/) |
+| [AgriciDaniel/claude-obsidian](https://github.com/AgriciDaniel/claude-obsidian) | 17.1k | Obsidian + Claude Code 的 AI 第二大脑：将资料整理成纯 Markdown 知识图谱，支持 AI 笔记与 PKM，基于 Karpath… | [SAFE](https://agentskillshub.top/skill/AgriciDaniel/claude-obsidian/) |
 | [eugeniughelbur/obsidian-second-brain](https://github.com/eugeniughelbur/obsidian-second-brain) | 5.6k | Claude Code等7个CLI agent的持久记忆，以Markdown存储于Obsidian库。含45个命令：语义搜索、笔记改写、免密网络研究和定时维护… | [SAFE](https://agentskillshub.top/skill/eugeniughelbur/obsidian-second-brain/) |
 | [Ar9av/obsidian-wiki](https://github.com/Ar9av/obsidian-wiki) | 3.9k | 通过 Obsidian wiki 构建和维护数字大脑的 AI agent 框架，agent 记忆系统 | [SAFE](https://agentskillshub.top/skill/Ar9av/obsidian-wiki/) |
 | [SamurAIGPT/llm-wiki-agent](https://github.com/SamurAIGPT/llm-wiki-agent) | 3.8k | 自维护个人知识库：导入资料，Claude（或 Codex/Gemini）提取知识并维护互联 wiki。支持 Claude Code、Codex、OpenCod… | [SAFE](https://agentskillshub.top/skill/SamurAIGPT/llm-wiki-agent/) |
@@ -90,13 +90,13 @@
 | [juliye2025/evil-read-arxiv](https://github.com/juliye2025/evil-read-arxiv) | 1.8k | Claude Code+Obsidian，快速读论文 | [SAFE](https://agentskillshub.top/skill/juliye2025/evil-read-arxiv/) |
 | [917Dhj/DeepPaperNote](https://github.com/917Dhj/DeepPaperNote) | 1.5k | 把一篇密集论文整理成值得保留的 Obsidian 笔记：按领域方式阅读，关联库中论文，服务自己的研究。适用于 Claude Code、Codex、Cursor… | [SAFE](https://agentskillshub.top/skill/917Dhj/DeepPaperNote/) |
 | [bevibing/tutor-skills](https://github.com/bevibing/tutor-skills) | 1.5k | 将 PDF、文档和代码库转换为 Obsidian 学习知识库的 Claude Code skill | [SAFE](https://agentskillshub.top/skill/bevibing/tutor-skills/) |
-| [avenoxai/avenoxbeyin](https://github.com/avenoxai/avenoxbeyin) | 1.1k | 一条命令启动 AI 第二大脑：开源 Obsidian + Claude Code 系统，支持跨会话持久记忆。avenox.lol/beyin.md | [SAFE](https://agentskillshub.top/skill/avenoxai/avenoxbeyin/) |
+| [avenoxai/avenoxbeyin](https://github.com/avenoxai/avenoxbeyin) | 1.2k | 一条命令启动 AI 第二大脑：开源 Obsidian + Claude Code 系统，支持跨会话持久记忆。avenox.lol/beyin.md | [SAFE](https://agentskillshub.top/skill/avenoxai/avenoxbeyin/) |
 | [NicholasSpisak/second-brain](https://github.com/NicholasSpisak/second-brain) | 798 | 由 LLM 维护的 Obsidian 个人知识库，基于 Andrej Karpathy 的 LLM Wiki 模式。 | [SAFE](https://agentskillshub.top/skill/NicholasSpisak/second-brain/) |
 | [pablo-mano/Obsidian-CLI-skill](https://github.com/pablo-mano/Obsidian-CLI-skill) | 465 | 供 Claude Code 和其他 agent 使用的 Obsidian skill | [SAFE](https://agentskillshub.top/skill/pablo-mano/Obsidian-CLI-skill/) |
-| [XMihura/Kanvas](https://github.com/XMihura/Kanvas) | 451 | 使用 Obsidian Canvas 可视化管理项目，协同人类与 AI agent。 | [SAFE](https://agentskillshub.top/skill/XMihura/Kanvas/) |
+| [XMihura/Kanvas](https://github.com/XMihura/Kanvas) | 450 | 使用 Obsidian Canvas 可视化管理项目，协同人类与 AI agent。 | [SAFE](https://agentskillshub.top/skill/XMihura/Kanvas/) |
 | [Encod3d-Sec/TORCH](https://github.com/Encod3d-Sec/TORCH) | 345 | 基于 Karpathy LLM 的 Claude 渗透测试/漏洞赏金框架，使用 Obsidian | [SAFE](https://agentskillshub.top/skill/Encod3d-Sec/TORCH/) |
 | [AgriciDaniel/claude-canvas](https://github.com/AgriciDaniel/claude-canvas) | 308 | 面向 Obsidian Canvas 的 AI 视觉创作，生成演示文稿、流程图、情绪板、知识图谱和画廊。 | [SAFE](https://agentskillshub.top/skill/AgriciDaniel/claude-canvas/) |
-| [ArtemXTech/claude-code-obsidian-starter](https://github.com/ArtemXTech/claude-code-obsidian-starter) | 231 | 免费入门套件：Claude Code + Obsidian。预配置 vault，包含项目、任务、客户和日常事务的 skills，打开即可使用。 | [SAFE](https://agentskillshub.top/skill/ArtemXTech/claude-code-obsidian-starter/) |
+| [ArtemXTech/claude-code-obsidian-starter](https://github.com/ArtemXTech/claude-code-obsidian-starter) | 232 | 免费入门套件：Claude Code + Obsidian。预配置 vault，包含项目、任务、客户和日常事务的 skills，打开即可使用。 | [SAFE](https://agentskillshub.top/skill/ArtemXTech/claude-code-obsidian-starter/) |
 | [EESJGong/scholar-skill](https://github.com/EESJGong/scholar-skill) | 228 | 用于在 Obsidian 中进行学术阅读、知识关联、反思和知识演化的 OpenClaw skill | [SAFE](https://agentskillshub.top/skill/EESJGong/scholar-skill/) |
 | [gapmiss/obsidian-plugin-skill](https://github.com/gapmiss/obsidian-plugin-skill) | 204 | Obsidian.md 插件开发 Agent skill | [SAFE](https://agentskillshub.top/skill/gapmiss/obsidian-plugin-skill/) |
 | [Michael-OvO/obsidian-knowledge-agent](https://github.com/Michael-OvO/obsidian-knowledge-agent) | 203 | 由 agent 驱动，将原始材料（PDF、幻灯片、教学大纲、论文、URL）转为结构化教学级 Obsidian 笔记：导入、编译、分发。 | [SAFE](https://agentskillshub.top/skill/Michael-OvO/obsidian-knowledge-agent/) |
@@ -105,7 +105,7 @@
 | [benoror/obsidianos_work](https://github.com/benoror/obsidianos_work) | 165 | ObsidianOS - 工作知识库 | [CAUTION](https://agentskillshub.top/skill/benoror/obsidianos_work/) |
 | [kv0906/pm-kit](https://github.com/kv0906/pm-kit) | 141 | 面向 Coding Agents 的 AI 辅助项目管理工作区：用 Markdown skills 记录每日站会、决策、阻塞、文档和迭代评审 | [SAFE](https://agentskillshub.top/skill/kv0906/pm-kit/) |
 | [SherwinQ/karpathy-wiki](https://github.com/SherwinQ/karpathy-wiki) | 124 | 基于 Andrej Karpathy 提出的 LLM Wiki 模式构建的 Agent Skill，将碎片信息转为结构化、可检索的个人知识库。 | [SAFE](https://agentskillshub.top/skill/SherwinQ/karpathy-wiki/) |
-| [songzhuozhu/obsidian-llm-wiki](https://github.com/songzhuozhu/obsidian-llm-wiki) | 122 | 让 LLM 成为 wiki 维护者，受 Karpathy 的 LLM Wiki 启发，适用于 Obsidian、Claude Code 和 Codex。 | [SAFE](https://agentskillshub.top/skill/songzhuozhu/obsidian-llm-wiki/) |
+| [songzhuozhu/obsidian-llm-wiki](https://github.com/songzhuozhu/obsidian-llm-wiki) | 123 | 让 LLM 成为 wiki 维护者，受 Karpathy 的 LLM Wiki 启发，适用于 Obsidian、Claude Code 和 Codex。 | [SAFE](https://agentskillshub.top/skill/songzhuozhu/obsidian-llm-wiki/) |
 | [jdpolasky/ai-chief-of-staff](https://github.com/jdpolasky/ai-chief-of-staff) | 114 | 基于 Claude Code 和 Obsidian 构建的 AI Chief of Staff，ADHD 辅助工具，已被 chief-of-staff-2 取… | [SAFE](https://agentskillshub.top/skill/jdpolasky/ai-chief-of-staff/) |
 | [jovaneyck/obsidian-ai-agent-stuff](https://github.com/jovaneyck/obsidian-ai-agent-stuff) | 99 | AI 增强的 Obsidian 使用场景代码和提示词 | [SAFE](https://agentskillshub.top/skill/jovaneyck/obsidian-ai-agent-stuff/) |
 | [LearnPrompt/afu-llm-todo](https://github.com/LearnPrompt/afu-llm-todo) | 87 | Afu · LLM Todo：将 Obsidian 收件箱变成动态 wiki，再生成本周待办卡片 | [SAFE](https://agentskillshub.top/skill/LearnPrompt/afu-llm-todo/) |
@@ -132,12 +132,12 @@
 | [coddingtonbear/obsidian-local-rest-api](https://github.com/coddingtonbear/obsidian-local-rest-api) | 3.3k | 为你的 vault 提供安全的 REST API 和 Model Context Protocol (MCP) 服务器。 | [SAFE](https://agentskillshub.top/skill/coddingtonbear/obsidian-local-rest-api/) |
 | [lucasastorian/llmwiki](https://github.com/lucasastorian/llmwiki) | 1.8k | Karpathy 的 LLM Wiki 开源实现。上传文档，通过 MCP 连接 Claude 账户，让它编写 wiki！ | [SAFE](https://agentskillshub.top/skill/lucasastorian/llmwiki/) |
 | [bitbonsai/mcpvault](https://github.com/bitbonsai/mcpvault) | 1.7k | 用于安全访问 Obsidian vault 的轻量级 Model Context Protocol (MCP) 服务器 | [SAFE](https://agentskillshub.top/skill/bitbonsai/mcpvault/) |
-| [jacksteamdev/obsidian-mcp-tools](https://github.com/jacksteamdev/obsidian-mcp-tools) | 828 | 为 Claude 或任意 MCP 客户端添加 Obsidian 集成，如语义搜索和自定义 Templater 提示词。 | [SAFE](https://agentskillshub.top/skill/jacksteamdev/obsidian-mcp-tools/) |
+| [jacksteamdev/obsidian-mcp-tools](https://github.com/jacksteamdev/obsidian-mcp-tools) | 829 | 为 Claude 或任意 MCP 客户端添加 Obsidian 集成，如语义搜索和自定义 Templater 提示词。 | [SAFE](https://agentskillshub.top/skill/jacksteamdev/obsidian-mcp-tools/) |
 | [StevenStavrakis/obsidian-mcp](https://github.com/StevenStavrakis/obsidian-mcp) | 755 | 用于 Obsidian 的简单 MCP 服务器 | [SAFE](https://agentskillshub.top/skill/StevenStavrakis/obsidian-mcp/) |
-| [cyanheads/obsidian-mcp-server](https://github.com/cyanheads/obsidian-mcp-server) | 725 | 通过 MCP 读写、搜索并精准编辑 Obsidian vault 的笔记、标签和 frontmatter，支持 STDIO 或 Streamable HTTP。 | [SAFE](https://agentskillshub.top/skill/cyanheads/obsidian-mcp-server/) |
+| [cyanheads/obsidian-mcp-server](https://github.com/cyanheads/obsidian-mcp-server) | 727 | 通过 MCP 读写、搜索并精准编辑 Obsidian vault 的笔记、标签和 frontmatter，支持 STDIO 或 Streamable HTTP。 | [SAFE](https://agentskillshub.top/skill/cyanheads/obsidian-mcp-server/) |
 | [itechmeat/open-second-brain](https://github.com/itechmeat/open-second-brain) | 644 | Hermes Agent 的记忆存于 Obsidian，记录项目上下文；夜间处理修正，形成带置信度的偏好。支持 Claude Code、Codex、OpenC… | [SAFE](https://agentskillshub.top/skill/itechmeat/open-second-brain/) |
 | [aaronsb/obsidian-mcp-plugin](https://github.com/aaronsb/obsidian-mcp-plugin) | 471 | 为 Obsidian 提供 MCP 服务器，通过语义操作和 HTTP 传输让 AI 工具直接访问知识库。 | [CAUTION](https://agentskillshub.top/skill/aaronsb/obsidian-mcp-plugin/) |
-| [iansinnott/obsidian-claude-code-mcp](https://github.com/iansinnott/obsidian-claude-code-mcp) | 366 | 通过 Model Context Protocol (MCP) 将 Claude Code 和其他 AI 工具连接到 Obsidian 笔记 | [SAFE](https://agentskillshub.top/skill/iansinnott/obsidian-claude-code-mcp/) |
+| [iansinnott/obsidian-claude-code-mcp](https://github.com/iansinnott/obsidian-claude-code-mcp) | 367 | 通过 Model Context Protocol (MCP) 将 Claude Code 和其他 AI 工具连接到 Obsidian 笔记 | [SAFE](https://agentskillshub.top/skill/iansinnott/obsidian-claude-code-mcp/) |
 | [newtype-01/obsidian-mcp](https://github.com/newtype-01/obsidian-mcp) | 309 | Obsidian MCP（Model Context Protocol）服务器 | [SAFE](https://agentskillshub.top/skill/newtype-01/obsidian-mcp/) |
 | [GumbyEnder/hermes-kanban](https://github.com/GumbyEnder/hermes-kanban) | 275 | 专用 Obsidian 插件和 Hermes skill，利用库内看板让 Hermes 自主执行项目 | [SAFE](https://agentskillshub.top/skill/GumbyEnder/hermes-kanban/) |
 | [jimprosser/obsidian-web-mcp](https://github.com/jimprosser/obsidian-web-mcp) | 192 | 远程 MCP server 访问 Obsidian vault，支持 Claude、手机和 MCP client；OAuth 2.0、Cloudflare T… | [SAFE](https://agentskillshub.top/skill/jimprosser/obsidian-web-mcp/) |
@@ -160,6 +160,7 @@
 | [sodam-ai/SoDam-WikiMate](https://github.com/sodam-ai/SoDam-WikiMate) | 49 | Claude Code 插件+MCP core：整理 Obsidian 原文库，建笔记、关联分类总结，可索引 Notion；健康检查、无删除修复、审批与注入防… | [SAFE](https://agentskillshub.top/skill/sodam-ai/SoDam-WikiMate/) |
 | [oomkapwn/enquire-mcp](https://github.com/oomkapwn/enquire-mcp) | 38 | 面向 AI 记忆的 Obsidian MCP：支持新鲜度感知、引用、本地优先，默认只读。兼容 Dataview、Bases、PDFs 及各类 agent。 | [SAFE](https://agentskillshub.top/skill/oomkapwn/enquire-mcp/) |
 | [Piotr1215/mcp-obsidian](https://github.com/Piotr1215/mcp-obsidian) | 25 | 用于与本地 Obsidian 笔记交互的简单 MCP 服务器 | [SAFE](https://agentskillshub.top/skill/Piotr1215/mcp-obsidian/) |
+| [zzyong24/thirdspace-pub](https://github.com/zzyong24/thirdspace-pub) | 15 | ThirdSpace：基于 MCP 协议的个人知识管理系统，兼容 Obsidian | [SAFE](https://agentskillshub.top/skill/zzyong24/thirdspace-pub/) |
 | [yejianye/ob-smart-connections-mcp](https://github.com/yejianye/ob-smart-connections-mcp) | 14 | Obsidian Smart Connections 插件的 MCP Server | [SAFE](https://agentskillshub.top/skill/yejianye/ob-smart-connections-mcp/) |
 | [dan6684/smart-connections-mcp](https://github.com/dan6684/smart-connections-mcp) | 11 | 通过语义搜索向 Claude Code 提供 Obsidian Smart Connections 向量数据库的 MCP server | [SAFE](https://agentskillshub.top/skill/dan6684/smart-connections-mcp/) |
 | [substrate-systems/evermatter](https://github.com/substrate-systems/evermatter) | 9 | Evermatter：AI agent 受控长期记忆，含来源、证据与认知状态的知识图谱，经 MCP 接入 Claude、ChatGPT、Codex、Cursor | [SAFE](https://agentskillshub.top/skill/substrate-systems/evermatter/) |
@@ -177,9 +178,9 @@
 | [nhaouari/obsidian-textgenerator-plugin](https://github.com/nhaouari/obsidian-textgenerator-plugin) | 2.0k | Text Generator 是 Obsidian 插件，可使用 OpenAI、Anthropic、Google 及本地模型生成文本内容。 | [SAFE](https://agentskillshub.top/skill/nhaouari/obsidian-textgenerator-plugin/) |
 | [Lapis0x0/obsidian-yolo](https://github.com/Lapis0x0/obsidian-yolo) | 1.4k | Agent 原生 AI 助手——聊天、写作、白板和学习一体化。 | [SAFE](https://agentskillshub.top/skill/Lapis0x0/obsidian-yolo/) |
 | [s2b-dev/smart-second-brain](https://github.com/s2b-dev/smart-second-brain) | 1.4k | Obsidian 插件：改进搜索、交互式知识图谱，以及了解笔记的 AI 助手。 | [SAFE](https://agentskillshub.top/skill/s2b-dev/smart-second-brain/) |
-| [green-dalii/obsidian-llm-wiki](https://github.com/green-dalii/obsidian-llm-wiki) | 845 | Karpathy 的 LLM Wiki Obsidian 插件：将笔记和 PDF 转为关联知识库，支持实体页、概念页、图谱问答和本地隐私。 | [SAFE](https://agentskillshub.top/skill/green-dalii/obsidian-llm-wiki/) |
-| [infiolab/infio-copilot](https://github.com/infiolab/infio-copilot) | 658 | 受 Cursor 启发的 Obsidian AI 助手，提供智能自动补全和选中笔记互动聊天 | [SAFE](https://agentskillshub.top/skill/infiolab/infio-copilot/) |
-| [freestylefly/wesight-obsidian](https://github.com/freestylefly/wesight-obsidian) | 484 | WeSight 的 Obsidian 插件，用于本地 agent 运行时 | [SAFE](https://agentskillshub.top/skill/freestylefly/wesight-obsidian/) |
+| [green-dalii/obsidian-llm-wiki](https://github.com/green-dalii/obsidian-llm-wiki) | 865 | Karpathy 的 LLM Wiki Obsidian 插件：将笔记和 PDF 转为关联知识库，支持实体页、概念页、图谱问答和本地隐私。 | [SAFE](https://agentskillshub.top/skill/green-dalii/obsidian-llm-wiki/) |
+| [infiolab/infio-copilot](https://github.com/infiolab/infio-copilot) | 657 | 受 Cursor 启发的 Obsidian AI 助手，提供智能自动补全和选中笔记互动聊天 | [SAFE](https://agentskillshub.top/skill/infiolab/infio-copilot/) |
+| [freestylefly/wesight-obsidian](https://github.com/freestylefly/wesight-obsidian) | 485 | WeSight 的 Obsidian 插件，用于本地 agent 运行时 | [SAFE](https://agentskillshub.top/skill/freestylefly/wesight-obsidian/) |
 | [hkcanan/katmer-code](https://github.com/hkcanan/katmer-code) | 479 | Obsidian 多提供商 AI 侧栏：Claude、Gemini、Codex、Antigravity。按标签页路由、同标签页咨询、内联差异、自动镜像 CLA… | [SAFE](https://agentskillshub.top/skill/hkcanan/katmer-code/) |
 | [qgrail/obsidian-ai-assistant](https://github.com/qgrail/obsidian-ai-assistant) | 374 | Obsidian 的 AI 助手插件 | [SAFE](https://agentskillshub.top/skill/qgrail/obsidian-ai-assistant/) |
 | [TarsLab/obsidian-tars](https://github.com/TarsLab/obsidian-tars) | 337 | Obsidian tars 插件，支持基于标签建议生成文本，兼容 DeepSeek、Claude、OpenAI、OpenRouter、SiliconFlow、… | [SAFE](https://agentskillshub.top/skill/TarsLab/obsidian-tars/) |
@@ -192,10 +193,10 @@
 | [edonyzpc/personal-assistant](https://github.com/edonyzpc/personal-assistant) | 150 | 利用 AI agent 和流程优化技术，帮助自动管理 Obsidian 的插件 | [SAFE](https://agentskillshub.top/skill/edonyzpc/personal-assistant/) |
 | [rpggio/obsidian-chat-stream](https://github.com/rpggio/obsidian-chat-stream) | 146 | 用于在 Obsidian Canvas 中使用 AI 补全画布节点线程的插件 | [SAFE](https://agentskillshub.top/skill/rpggio/obsidian-chat-stream/) |
 | [mcncarl/ailu](https://github.com/mcncarl/ailu) | 122 | Obsidian 本地 Agent 聊天与内容发布工作室 | [SAFE](https://agentskillshub.top/skill/mcncarl/ailu/) |
-| [takeshy/obsidian-gemini-helper](https://github.com/takeshy/obsidian-gemini-helper) | 119 | 支持聊天、工作流自动化和语义搜索（RAG）的 AI 助手，由 Gemini API 或 CLI 工具驱动。 | [SAFE](https://agentskillshub.top/skill/takeshy/obsidian-gemini-helper/) |
+| [takeshy/obsidian-gemini-helper](https://github.com/takeshy/obsidian-gemini-helper) | 120 | 支持聊天、工作流自动化和语义搜索（RAG）的 AI 助手，由 Gemini API 或 CLI 工具驱动。 | [SAFE](https://agentskillshub.top/skill/takeshy/obsidian-gemini-helper/) |
 | [Agents365-ai/obsidian-ai-tagger-universe](https://github.com/Agents365-ai/obsidian-ai-tagger-universe) | 112 | 一个智能 Obsidian 插件，利用 AI 自动分析笔记内容并推荐相关标签，支持本地和云端 LLM 服务。 | [SAFE](https://agentskillshub.top/skill/Agents365-ai/obsidian-ai-tagger-universe/) |
+| [takeshy/obsidian-local-llm-hub](https://github.com/takeshy/obsidian-local-llm-hub) | 103 | Obsidian 本地 AI 中心，支持 LLM 对话、vault 工具、MCP servers、RAG、工作流自动化、加密和编辑历史，无需云端。 | [SAFE](https://agentskillshub.top/skill/takeshy/obsidian-local-llm-hub/) |
 | [Pardesco/hypernovum](https://github.com/Pardesco/hypernovum) | 102 | 面向第二大脑的 Agent Ops：基于 Three.js 的 Obsidian 3D IDE，将 vault 可视化为代码城市，调度 Claude Code… | [SAFE](https://agentskillshub.top/skill/Pardesco/hypernovum/) |
-| [takeshy/obsidian-local-llm-hub](https://github.com/takeshy/obsidian-local-llm-hub) | 102 | Obsidian 本地 AI 中心，支持 LLM 对话、vault 工具、MCP servers、RAG、工作流自动化、加密和编辑历史，无需云端。 | [SAFE](https://agentskillshub.top/skill/takeshy/obsidian-local-llm-hub/) |
 | [istib/obsidian-paperclip](https://github.com/istib/obsidian-paperclip) | 96 | 无需离开 Obsidian，即可浏览、评论并将 Paperclip 问题分配给 agents。 | [SAFE](https://agentskillshub.top/skill/istib/obsidian-paperclip/) |
 | [manimohans/obsidian-local-llm-helper](https://github.com/manimohans/obsidian-local-llm-helper) | 94 | Obsidian 插件，用于处理文本、与 AI 对话并语义搜索笔记，支持兼容 OpenAI 的 LLM 服务器（Ollama、LM Studio、vLLM 等… | [SAFE](https://agentskillshub.top/skill/manimohans/obsidian-local-llm-helper/) |
 | [deivid11/obsidian-claude-code-plugin](https://github.com/deivid11/obsidian-claude-code-plugin) | 88 | Obsidian 的交互式 Claude Code 集成 | [SAFE](https://agentskillshub.top/skill/deivid11/obsidian-claude-code-plugin/) |
@@ -224,7 +225,7 @@
 | [undefined-ui/second-brain-os](https://github.com/undefined-ui/second-brain-os) | 1.7k | 能自我维护的 AI 第二大脑，包含指南、起始知识库、agent skills 和脚本，用于在 Claude Code 和 Obsidian 中构建自组织知识库。 | [SAFE](https://agentskillshub.top/skill/undefined-ui/second-brain-os/) |
 | [alchaincyf/obsidian-ai-orange-book](https://github.com/alchaincyf/obsidian-ai-orange-book) | 1.5k | Obsidian + Claude Code：用 AI 重建你的第二大脑 | [SAFE](https://agentskillshub.top/skill/alchaincyf/obsidian-ai-orange-book/) |
 | [jaredrhod/ai-memory-vault](https://github.com/jaredrhod/ai-memory-vault) | 762 | 让 AI 拥有持久记忆：将 Obsidian 知识库变成工作记忆的开源系统与模板。无需向量数据库，只用 Markdown。 | [SAFE](https://agentskillshub.top/skill/jaredrhod/ai-memory-vault/) |
-| [shannhk/llm-wikid](https://github.com/shannhk/llm-wikid) | 435 | 面向 Obsidian 的 Karpathy 风格 LLM 知识库。克隆后运行 Claude Code，构建你的第二大脑。 | [SAFE](https://agentskillshub.top/skill/shannhk/llm-wikid/) |
+| [shannhk/llm-wikid](https://github.com/shannhk/llm-wikid) | 436 | 面向 Obsidian 的 Karpathy 风格 LLM 知识库。克隆后运行 Claude Code，构建你的第二大脑。 | [SAFE](https://agentskillshub.top/skill/shannhk/llm-wikid/) |
 | [lpaiu-cs/osk-system](https://github.com/lpaiu-cs/osk-system) | 163 | 基于来源的 MCP 记忆运行时和兼容 Obsidian 的 LLM agent 知识库模板。 | [SAFE](https://agentskillshub.top/skill/lpaiu-cs/osk-system/) |
 | [Abilityai/cornelius](https://github.com/Abilityai/cornelius) | 123 | Claude Code + Obsidian 的 AI 第二大脑模板 | [SAFE](https://agentskillshub.top/skill/Abilityai/cornelius/) |
 | [brianpetro/obsidian-smart-templates](https://github.com/brianpetro/obsidian-smart-templates) | 117 | Smart Templates 是用于在 Obsidian 中生成结构化内容的 AI 模板，支持本地模型、Anthropic Claude、Gemini、Op… | [SAFE](https://agentskillshub.top/skill/brianpetro/obsidian-smart-templates/) |
@@ -256,7 +257,7 @@
 | [dannymcc/Granola-to-Obsidian](https://github.com/dannymcc/Granola-to-Obsidian) | 228 | 自动将 Granola AI 笔记同步到 Obsidian 的插件 | [SAFE](https://agentskillshub.top/skill/dannymcc/Granola-to-Obsidian/) |
 | [SIXIANGGUO/cc-note-ops](https://github.com/SIXIANGGUO/cc-note-ops) | 211 | 由 Claude Code 驱动的 Obsidian 笔记操作面板 | [SAFE](https://agentskillshub.top/skill/SIXIANGGUO/cc-note-ops/) |
 | [h1papc11/healthcare-ai-agent-vault](https://github.com/h1papc11/healthcare-ai-agent-vault) | 141 | 面向家庭的 AI agent 医疗资料库，结合 Obsidian 模板、AI 提示词工作流和 Apple Health 导出的 TypeScript 预处理流程 | [SAFE](https://agentskillshub.top/skill/h1papc11/healthcare-ai-agent-vault/) |
-| [iurykrieger/claude-bedrock](https://github.com/iurykrieger/claude-bedrock) | 113 | Obsidian 知识库第二大脑自动化：通过 Claude Code skills 管理实体、导入、压缩和同步 | [SAFE](https://agentskillshub.top/skill/iurykrieger/claude-bedrock/) |
+| [iurykrieger/claude-bedrock](https://github.com/iurykrieger/claude-bedrock) | 114 | Obsidian 知识库第二大脑自动化：通过 Claude Code skills 管理实体、导入、压缩和同步 | [SAFE](https://agentskillshub.top/skill/iurykrieger/claude-bedrock/) |
 | [ekadetov/llm-wiki](https://github.com/ekadetov/llm-wiki) | 111 | LLM Wiki——用于在 Obsidian 中构建持久、不断积累知识库的 Claude Code 插件 | [SAFE](https://agentskillshub.top/skill/ekadetov/llm-wiki/) |
 | [capitalparser/notebooklm-wiki-pipeline](https://github.com/capitalparser/notebooklm-wiki-pipeline) | 95 | 通过 NotebookLM MCP 将 Google Drive PDF 转为 Obsidian wiki 笔记，无需加载完整 PDF 到 Claude 上下… | [SAFE](https://agentskillshub.top/skill/capitalparser/notebooklm-wiki-pipeline/) |
 | [trapoom555/claude-paperloom](https://github.com/trapoom555/claude-paperloom) | 95 | 用于 Claude Code + Obsidian 自维护研究知识图谱的插件 | [SAFE](https://agentskillshub.top/skill/trapoom555/claude-paperloom/) |
@@ -286,4 +287,4 @@
 
 ---
 
-机器可读版本:[`data/skills.json`](data/skills.json)。生成于 2026-12-08。
+机器可读版本:[`data/skills.json`](data/skills.json)。生成于 2026-12-09。
